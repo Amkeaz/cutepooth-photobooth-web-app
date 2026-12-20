@@ -20,8 +20,3 @@ npm run dev
 
 Tanpa konfigurasi `.env`, `cutepooth` otomatis berjalan dengan **Mode Uji Lokal (IndexedDB)** sehingga kamu bisa langsung mengetes alur kirim link & buka di tab lain pada browser yang sama.
 
-## Menghubungkan Supabase Free Tier (Untuk Berbagi Lintas Perangkat)
-1. Buat proyek gratis di Supabase.
-2. Buka **SQL Editor** di dashboard Supabase, lalu jalankan isi file `supabase/schema.sql`.
-3. Salin `.env.example` menjadi `.env`, lalu isi `VITE_SUPABASE_URL` dan `VITE_SUPABASE_PUBLISHABLE_KEY` dari **Project Settings -> API**.
-4. Restart server dev (`npm run dev`).
